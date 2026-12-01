@@ -21,8 +21,8 @@ from torch.nn.utils import clip_grad_norm_
 import csv
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from CALSESD.env import BatchCVRPEnv, CVRPGridEnvForLatent
-from CALSESD.DCVRP import GeometryDynamicPointerPolicy, ValueNetwork, build_geometry_data
-from CALSESD.DCVRP.hybrid_latent_search import HybridLatentSearch, HybridSearchConfig, search_stream_seed
+from CALSESD.models import GeometryDynamicPointerPolicy, ValueNetwork, build_geometry_data
+from CALSESD.models.hybrid_latent_search import HybridLatentSearch, HybridSearchConfig, search_stream_seed
 
 @dataclass
 class Config:
